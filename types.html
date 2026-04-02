@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scottish Cats | Home</title>
+    <style>
+        :root {
+            --primary: #ffb5a7;
+            --dark: #2d3436;
+            --accent: #f9dcc4;
+            --text: #4a4a4a;
+        }
+
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            margin: 0; 
+            background: #fff1f0; 
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* КРУТА ШАПКА З ФОНОМ */
+        header { 
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1513245533414-1628003666f7?q=80&w=1500&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        header h1 { font-size: 4rem; margin: 0; letter-spacing: 3px; }
+
+        /* СУЧАСНЕ МЕНЮ */
+        nav { 
+            background: white; 
+            padding: 15px; 
+            display: flex; 
+            justify-content: center; 
+            gap: 30px;
+            position: sticky; 
+            top: 0; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            z-index: 1000;
+        }
+
+        nav a { 
+            text-decoration: none; 
+            color: var(--dark); 
+            font-weight: 600; 
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            padding: 8px 15px;
+            border-radius: 8px;
+        }
+
+        nav a:hover { background: var(--primary); color: white; }
+        nav a.active { background: var(--primary); color: white; }
+
+        /* КОНТЕНТ КАРТКАМИ */
+        main { max-width: 1200px; margin: 50px auto; padding: 0 20px; }
+
+        .hero-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+
+        .hero-text h2 { font-size: 2.5rem; color: var(--dark); }
+        
+        .hero-image img { 
+            width: 100%; 
+            border-radius: 30px; 
+            box-shadow: 20px 20px 0px var(--accent);
+        }
+
+        /* ФУТЕР */
+        footer { 
+            background: var(--dark); 
+            color: white; 
+            padding: 60px 20px; 
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SCOTTISH CATS</h1>
+        <p>Світ елегантності та ніжності</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="active">Головна</a>
+        <a href="types.html">Види</a>
+        <a href="care.html">Догляд</a>
+        <a href="history.html">Історія</a>
+    </nav>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-text">
+                <h2>Більше ніж просто коти</h2>
+                <p>Шотландська порода — це спокій, грація та відданість. Дізнайтесь, чому мільйони людей обирають саме цих пухнастиків для свого дому.</p>
+                <button onclick="location.href='history.html'" style="padding: 15px 30px; background: var(--primary); border: none; border-radius: 50px; color: white; font-weight: bold; cursor: pointer;">ЧИТАТИ ІСТОРІЮ</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=600" alt="Scottish Fold">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 СВІТ ШОТЛАНДСЬКИХ КОТІВ. ВСІ ПРАВА ЗАХИЩЕНІ ЛАПКАМИ.</p>
+    </footer>
+
+</body>
+</html>
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 40px;">
+    
+    <div style="background: white; padding: 30px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-top: 5px solid #ffb5a7;">
+        <h3 style="color: #2d3436; font-size: 1.4rem;">🥩 Харчування</h3>
+        <p style="color: #636e72;">Шотландці схильні до зайвої ваги. Обирайте корми супер-преміум класу та не забувайте про свіжу воду.</p>
+    </div>
+
+    <div style="background: white; padding: 30px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-top: 5px solid #ffb5a7;">
+        <h3 style="color: #2d3436; font-size: 1.4rem;">🧼 Гігієна</h3>
+        <p style="color: #636e72;">Вушка фолдів потребують чистки раз на тиждень. Використовуйте тільки спеціальні лосьйони.</p>
+    </div>
+
+    <div style="background: white; padding: 30px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-top: 5px solid #ffb5a7;">
+        <h3 style="color: #2d3436; font-size: 1.4rem;">🧶 Розваги</h3>
+        <p style="color: #636e72;">Це інтелектуальні коти. Їм потрібні інтерактивні іграшки, щоб не нудьгувати наодинці.</p>
+    </div>
+
+</section>
+
+<section style="margin-top: 60px;">
+    <h2 style="text-align: center; margin-bottom: 40px;">Часті запитання</h2>
+    
+    <details style="background: white; padding: 20px; border-radius: 15px; margin-bottom: 15px; cursor: pointer; box-shadow: 0 5px 15px rgba(0,0,0,0.02);">
+        <summary style="font-weight: bold; color: #2d3436;">Чи важко доглядати за висловухими котами?</summary>
+        <p style="margin-top: 15px; color: #636e72;">Головне — стежити за вушками та здоров'ям суглобів. В іншому вони невибагливі.</p>
+    </details>
+
+    <details style="background: white; padding: 20px; border-radius: 15px; margin-bottom: 15px; cursor: pointer; box-shadow: 0 5px 15px rgba(0,0,0,0.02);">
+        <summary style="font-weight: bold; color: #2d3436;">Як часто потрібно чесати шерсть?</summary>
+        <p style="margin-top: 15px; color: #636e72;">Достатньо 1-2 разів на тиждень, щоб прибрати зайву шерсть та зберегти блиск.</p>
+    </details>
+</section>
+
+<div style="text-align: center; margin-top: 60px; padding: 50px; background: #f9dcc4; border-radius: 30px;">
+    <h3 style="margin-bottom: 20px;">Потрібна консультація ветеринара?</h3>
+    <button onclick="alert('Ми зв\'яжемося з вами найближчим часом!')" style="padding: 15px 40px; background: #2d3436; color: white; border: none; border-radius: 50px; cursor: pointer; font-weight: bold; transition: 0.3s;">ЗАПИСАТИСЬ</button>
+</div>
+<section style="margin-top: 80px;">
+    <h2 style="text-align: center; font-size: 2rem; color: #2d3436; margin-bottom: 40px;">Детальний розгляд забарвлень</h2>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+        
+        <div style="position: relative; overflow: hidden; border-radius: 20px; height: 300px; cursor: pointer; group;">
+            <img src="https://images.unsplash.com/photo-1513360309081-38f0d62b41f8?w=500" style="width: 100%; height: 100%; object-fit: cover; transition: 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.7)); padding: 20px; color: white;">
+                <h4 style="margin: 0;">Класичний блакитний</h4>
+                <p style="font-size: 0.8rem; margin: 5px 0 0;">Найпопулярніший колір породи</p>
+            </div>
+        </div>
+
+        <div style="position: relative; overflow: hidden; border-radius: 20px; height: 300px; cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=500" style="width: 100%; height: 100%; object-fit: cover; transition: 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.7)); padding: 20px; color: white;">
+                <h4 style="margin: 0;">Срібляста шиншила</h4>
+                <p style="font-size: 0.8rem; margin: 5px 0 0;">Елітне забарвлення з зеленими очима</p>
+            </div>
+        </div>
+
+        <div style="position: relative; overflow: hidden; border-radius: 20px; height: 300px; cursor: pointer;">
+            <img src="https://images.unsplash.com/photo-1548247416-ec66f4900b2e?w=500" style="width: 100%; height: 100%; object-fit: cover; transition: 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.7)); padding: 20px; color: white;">
+                <h4 style="margin: 0;">Рудий таббі</h4>
+                <p style="font-size: 0.8rem; margin: 5px 0 0;">Яскравий та енергійний вигляд</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div style="margin-top: 60px; padding: 40px; background: #2d3436; color: white; border-radius: 30px; display: flex; align-items: center; gap: 30px; flex-wrap: wrap;">
+    <div style="font-size: 3rem;">💡</div>
+    <div style="flex: 1;">
+        <h3 style="margin: 0 0 10px; color: #ffb5a7;">Порада експерта</h3>
+        <p style="margin: 0; font-size: 0.9rem; opacity: 0.8;">
+            Якщо ви обираєте кошеня для шоу-кар'єри, звертайте увагу на щільність прилягання вушок (для фолдів) та ідеальну "круглість" мордочки. Але пам'ятайте: характер важливіший за забарвлення!
+        </p>
+    </div>
+</div>
+<section style="margin-top: 80px; padding: 40px; background: white; border-radius: 30px; box-shadow: 0 10px 40px rgba(0,0,0,0.03);">
+    <h2 style="text-align: center; font-size: 2.2rem; color: #2d3436; margin-bottom: 50px;">Як змінюються шотландці з віком</h2>
+    
+    <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 30px; position: relative;">
+        
+        <div style="flex: 1; min-width: 200px; text-align: center;">
+            <div style="width: 80px; height: 80px; background: #ffb5a7; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-weight: bold; font-size: 1.2rem; box-shadow: 0 10px 20px rgba(255,181,167,0.4);">1</div>
+            <h4 style="margin-bottom: 10px;">1-2 Місяці</h4>
+            <p style="font-size: 0.9rem; color: #636e72;">Вушка починають загинатися (у фолдів). Кошенята схожі на маленькі пухнасті кульки.</p>
+        </div>
+
+        <div style="flex: 1; min-width: 200px; text-align: center;">
+            <div style="width: 80px; height: 80px; background: #f9dcc4; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-weight: bold; font-size: 1.2rem; box-shadow: 0 10px 20px rgba(249,220,196,0.4);">2</div>
+            <h4 style="margin-bottom: 10px;">6 Місяців</h4>
+            <p style="font-size: 0.9rem; color: #636e72;">Формується "дитяча" мордочка. Очі набувають свого фінального кольору.</p>
+        </div>
+
+        <div style="flex: 1; min-width: 200px; text-align: center;">
+            <div style="width: 80px; height: 80px; background: #2d3436; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-weight: bold; font-size: 1.2rem;">3</div>
+            <h4 style="margin-bottom: 10px;">1.5 Року</h4>
+            <p style="font-size: 0.9rem; color: #636e72;">Дорослий кіт. Потужні лапи, кругла голова та густа "плюшева" шерсть.</p>
+        </div>
+
+    </div>
+</section>
+
+<section style="margin-top: 80px; text-align: center; background: linear-gradient(135deg, #ffb5a7 0%, #f9dcc4 100%); padding: 60px; border-radius: 40px; color: white;">
+    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Не знаєте, кого обрати?</h2>
+    <p style="font-size: 1.2rem; margin-bottom: 40px; opacity: 0.9;">Пройдіть короткий інтерактивний тест!</p>
+    
+    <div id="quiz-box" style="background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); padding: 30px; border-radius: 20px; max-width: 500px; margin: 0 auto; border: 1px solid rgba(255,255,255,0.3);">
+        <p id="question" style="font-weight: bold; font-size: 1.3rem; margin-bottom: 25px;">Ви любите спокійних котів чи активних?</p>
+        <div style="display: flex; gap: 15px; justify-content: center;">
+            <button onclick="document.getElementById('quiz-result').innerText='Вам ідеально підійде Scottish Fold! 🛋️'; document.getElementById('quiz-result').style.display='block';" 
+                    style="padding: 12px 25px; border-radius: 50px; border: none; background: white; color: #ffb5a7; font-weight: bold; cursor: pointer; transition: 0.3s;">Спокійних</button>
+            <button onclick="document.getElementById('quiz-result').innerText='Ваш вибір — енергійний Scottish Straight! 🧶'; document.getElementById('quiz-result').style.display='block';" 
+                    style="padding: 12px 25px; border-radius: 50px; border: none; background: #2d3436; color: white; font-weight: bold; cursor: pointer; transition: 0.3s;">Активних</button>
+        </div>
+        <p id="quiz-result" style="margin-top: 25px; font-weight: bold; display: none; background: rgba(255,255,255,0.9); color: #2d3436; padding: 15px; border-radius: 10px;"></p>
+    </div>
+</section>
+<section style="margin-top: 80px; display: grid; grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); gap: 40px; align-items: stretch;">
+    
+    <div style="background: white; padding: 40px; border-radius: 35px; box-shadow: 0 15px 45px rgba(0,0,0,0.03); border-left: 10px solid #ffb5a7;">
+        <div style="font-size: 2.5rem; margin-bottom: 20px;">🧘‍♂️</div>
+        <h3 style="font-size: 1.8rem; color: #2d3436; margin-bottom: 15px;">Характер Scottish Fold</h3>
+        <ul style="list-style: none; padding: 0; color: #636e72; font-size: 1rem; line-height: 2;">
+            <li>✨ <b>Максимальний спокій:</b> Вони обожнюють лежати поруч.</li>
+            <li>✨ <b>Тихий голос:</b> Рідко нявкають, зазвичай просто мурчать.</li>
+            <li>✨ <b>"Поза Будди":</b> Часто сидять на спині, розслабивши живіт.</li>
+        </ul>
+    </div>
+
+    <div style="background: white; padding: 40px; border-radius: 35px; box-shadow: 0 15px 45px rgba(0,0,0,0.03); border-left: 10px solid #2d3436;">
+        <div style="font-size: 2.5rem; margin-bottom: 20px;">🏃‍♂️</div>
+        <h3 style="font-size: 1.8rem; color: #2d3436; margin-bottom: 15px;">Характер Scottish Straight</h3>
+        <ul style="list-style: none; padding: 0; color: #636e72; font-size: 1rem; line-height: 2;">
+            <li>✨ <b>Високий інтелект:</b> Швидко вчаться відчиняти двері.</li>
+            <li>✨ <b>Стрибучість:</b> На відміну від фолдів, обожнюють висоту.</li>
+            <li>✨ <b>Компаньйон:</b> Буде ходити за вами по всій квартирі.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section style="margin-top: 100px; text-align: center; padding: 80px 20px; background: #fff; border-radius: 50px; border: 2px dashed #f9dcc4;">
+    <h2 style="font-size: 2rem; color: #2d3436; margin-bottom: 20px;">Тепер ви знаєте все про види!</h2>
+    <p style="color: #636e72; margin-bottom: 40px;">Готові дізнатися, як правильно доглядати за обраним пухнастиком?</p>
+    
+    <a href="care.html" style="
+        display: inline-block;
+        padding: 20px 60px;
+        background: #2d3436;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 100px;
+        font-size: 1.2rem;
+        transition: 0.4s;
+        box-shadow: 0 15px 30px rgba(45, 52, 54, 0.2);
+    " onmouseover="this.style.transform='scale(1.05)'; this.style.background='#ffb5a7';" onmouseout="this.style.transform='scale(1)'; this.style.background='#2d3436';">
+        ПЕРЕЙТИ ДО ПОРАД ПО ДОГЛЯДУ 🐾
+    </a>
+</section>
+
+<div style="height: 50px;"></div> ```
+
+### Чому це виглядає як професійна робота:
+1.  **Акценти на кольорах:** Ми використали **персиковий** для Фолда (м'якість) та **темно-сірий** для Страйта (активність/сила).
+2.  **Список без крапок:** Використання смайлів замість маркерів робить текст легким для читання.
+3.  **Ефект кнопки:** При наведенні мишкою вона не просто змінює колір, а плавно збільшується — це називається "відгук інтерфейсу".
+
+Ця сторінка вже виглядає як повноцінний преміум-каталог. Що далі? Можемо додати **блок з фото-відгуками власників** саме для цих видів чи сторінка **`types.html`** вже ідеальна? 😊
